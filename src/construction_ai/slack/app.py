@@ -4,23 +4,22 @@ from dotenv import load_dotenv
 from slack_bolt import App
 from slack_bolt.adapter.socket_mode import SocketModeHandler
 
+from .handlers import register_handlers
+
 
 load_dotenv()
 
 app = App(token=os.environ["SLACK_BOT_TOKEN"])
 
-
-@app.event("app_mention")
-def handle_app_mention(event, say):
-    say(
-        text="Construction AI Assistant is online.",
-        thread_ts=event["ts"],
-    )
+register_handlers(app)
 
 
 if __name__ == "__main__":
+    print("Construction AI Assistant is running in Socket Mode.")
+
     handler = SocketModeHandler(
         app,
         os.environ["SLACK_APP_TOKEN"],
     )
+
     handler.start()
