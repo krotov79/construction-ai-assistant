@@ -1,0 +1,37 @@
+SourceVersionID,RelationshipType,TargetVersionID,Description
+AUR-SCP-001@Rev.01,references,AUR-BRF-001@Rev.01,Project definition and stakeholders
+AUR-SPEC-M-001@Rev.01,references,AUR-SCP-001@Rev.01,Project communication protocol
+AUR-M-301@Rev.01,references,AUR-SPEC-M-001@Rev.01,"Clause 4.2; 450 mm indicated, 600 mm required"
+AUR-M-301@Rev.02,references,AUR-SPEC-M-001@Rev.01,Clause 4.2; 600 mm indicated and required
+AUR-M-301@Rev.02,supersedes,AUR-M-301@Rev.01,Rev.02 replaces Rev.01
+AUR-M-301@Rev.02,implements_response,AUR-RFI-014-R@Rev.01,Revised clearance follows technical response
+AUR-M-401@Rev.01,references,AUR-SPEC-M-001@Rev.01,"Clause 4.3; 150 mm indicated, 250 mm required"
+AUR-RFI-014@Rev.01,references,AUR-M-301@Rev.01,Drawing at submission
+AUR-RFI-014@Rev.01,references,AUR-SPEC-M-001@Rev.01,Clause 4.2
+AUR-RFI-014@Rev.01,references,AUR-SCP-001@Rev.01,RFI procedure
+AUR-RFI-014-R@Rev.01,responds_to,AUR-RFI-014@Rev.01,Formal response to the request
+AUR-RFI-014-R@Rev.01,references,AUR-M-301@Rev.01,Original discrepancy
+AUR-RFI-014-R@Rev.01,references,AUR-SPEC-M-001@Rev.01,Required clearance
+AUR-RFI-REG,records_closure_of,AUR-RFI-014@Rev.01,Closed on 2026-06-08
+AUR-RFI-REG,references,AUR-RFI-014-R@Rev.01,Response evidence
+AUR-RFI-REG,references,AUR-M-301@Rev.01,Original discrepancy
+AUR-RFI-REG,references,AUR-M-301@Rev.02,Revised drawing; closure evidence
+AUR-RFI-REG,references,AUR-SPEC-M-001@Rev.01,Clause 4.2
+AUR-DR-021@Rev.01,references,AUR-SCH-001,Baseline daily target and milestone
+AUR-DR-021@Rev.01,references,AUR-LTR-006,Delay notice
+AUR-DR-021@Rev.01,references,AUR-SCP-001@Rev.01,Reporting procedure
+AUR-DR-022@Rev.01,references,AUR-SCH-001,Baseline daily target and milestone
+AUR-DR-022@Rev.01,references,AUR-DR-021@Rev.01,Previous daily shortfall
+AUR-DR-022@Rev.01,references,AUR-LTR-006,Outstanding delivery
+AUR-DR-022@Rev.01,references,AUR-SCP-001@Rev.01,Reporting procedure
+AUR-LTR-006,references,AUR-SCH-001,Baseline milestone at risk
+AUR-LTR-006,references,AUR-DR-021@Rev.01,Quantity affected by delivery delay
+AUR-MOM-012@Rev.01,references,AUR-RFI-REG,Closed RFI record
+AUR-MOM-012@Rev.01,references,AUR-RFI-014-R@Rev.01,Technical response
+AUR-MOM-012@Rev.01,references,AUR-M-301@Rev.02,Evidence of resolved Level 03 discrepancy
+AUR-MOM-012@Rev.01,references,AUR-M-401@Rev.01,Unresolved Level 04 interface
+AUR-MOM-012@Rev.01,references,AUR-SPEC-M-001@Rev.01,Clause 4.3
+AUR-MOM-012@Rev.01,references,AUR-DR-021@Rev.01,June 10 progress
+AUR-MOM-012@Rev.01,references,AUR-DR-022@Rev.01,June 11 progress
+AUR-MOM-012@Rev.01,references,AUR-SCH-001,Baseline milestone
+AUR-MOM-012@Rev.01,references,AUR-LTR-006,Delivery delay notice

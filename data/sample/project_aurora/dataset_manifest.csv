@@ -1,0 +1,15 @@
+DocumentID,Title,DocumentType,RelativePath,Originator,IssueDate,Revision,DocumentStatus,WorkflowStatus,RelatedDocumentIDs
+AUR-BRF-001,Project brief,Project Brief,000_service_delivery/AUR-BRF-001.pdf,Northstar Project Consultants,2026-05-01,Rev.01,Current,,
+AUR-SCP-001,Scope of services & communication protocol,Scope and Communication Protocol,000_service_delivery/AUR-SCP-001.pdf,Northstar Project Consultants,2026-05-04,Rev.01,Current,,AUR-BRF-001
+AUR-SPEC-M-001,Mechanical specification,Mechanical Specification,100_design/AUR-SPEC-M-001.pdf,Meridian Engineering Consultants,2026-05-11,Rev.01,Current,,AUR-SCP-001
+AUR-M-301,M-301 - Level 03 design extract,Design Extract,100_design/AUR-M-301_Rev01.pdf,Meridian Engineering Consultants,2026-05-28,Rev.01,Superseded,,AUR-SPEC-M-001
+AUR-M-301,M-301 - Level 03 design extract,Design Extract,100_design/AUR-M-301_Rev02.pdf,Meridian Engineering Consultants,2026-06-08,Rev.02,Current,,AUR-RFI-014-R;AUR-SPEC-M-001
+AUR-M-401,"M-401 - Level 04, grid C4 design extract",Design Extract,100_design/AUR-M-401_Rev01.pdf,Meridian Engineering Consultants,2026-06-08,Rev.01,Current,,AUR-SPEC-M-001
+AUR-RFI-014,Request for information RFI-014,RFI Request,600_project_controls/650_request_for_information/AUR-RFI-014.docx,Atlas Construction Ltd.,2026-06-02,Rev.01,Current,Closed,AUR-M-301;AUR-SCP-001;AUR-SPEC-M-001
+AUR-RFI-014-R,RFI-014 technical response,RFI Response,600_project_controls/650_request_for_information/AUR-RFI-014-R.docx,Meridian Engineering Consultants,2026-06-05,Rev.01,Current,,AUR-M-301;AUR-RFI-014;AUR-SPEC-M-001
+AUR-RFI-REG,RFI Register,RFI Register,600_project_controls/650_request_for_information/AUR-RFI-REG.xlsx,Atlas Construction Ltd.,2026-06-12,,Current,,AUR-M-301;AUR-RFI-014;AUR-RFI-014-R;AUR-SPEC-M-001
+AUR-MOM-012,Progress meeting minutes No. 12,Meeting Minutes,400_minutes/AUR-MOM-012.docx,Northstar Project Consultants,2026-06-12,Rev.01,Current,,AUR-DR-021;AUR-DR-022;AUR-LTR-006;AUR-M-301;AUR-M-401;AUR-RFI-014-R;AUR-RFI-REG;AUR-SCH-001;AUR-SPEC-M-001
+AUR-DR-021,Daily construction progress report - 10 June,Daily Report,500_reports/AUR-DR-021.docx,Atlas Construction Ltd.,2026-06-10,Rev.01,Current,,AUR-LTR-006;AUR-SCH-001;AUR-SCP-001
+AUR-DR-022,Daily construction progress report - 11 June,Daily Report,500_reports/AUR-DR-022.docx,Atlas Construction Ltd.,2026-06-11,Rev.01,Current,,AUR-DR-021;AUR-LTR-006;AUR-SCH-001;AUR-SCP-001
+AUR-SCH-001,Baseline Schedule,Baseline Schedule,600_project_controls/610_schedule_management/AUR-SCH-001.xlsx,Atlas Construction Ltd.,2026-06-01,,Current,,
+AUR-LTR-006,Notice of delayed material delivery,Contractor Letter,300_correspondence/AUR-LTR-006.docx,Atlas Construction Ltd.,2026-06-10,,Issued,,AUR-DR-021;AUR-SCH-001
